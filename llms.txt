@@ -1,0 +1,33 @@
+# Tutela by 3xb.me
+
+> Tutela is a modern, locally running and encrypted software application for professional legal guardians in Germany.
+
+Canonical: https://3xb.me/
+Company: 3xb.me, Severin Perković, Munich, Germany
+Contact: info@3xb.me
+
+## Product facts
+- Windows 10/11, 64-bit
+- .NET 10 / Blazor Server
+- Local SQLite + SQLCipher database
+- No mandatory Tutela cloud for case data
+- Case management and master data
+- German VBVG fee workflows (flat-rate and activity-based)
+- Asset management and financial statements
+- Court reports including workflows around § 1863 BGB
+- More than 2,000 PDF forms
+- DBF/FPT import from compatible legacy data
+- DATEV export
+- 2026 beta: free; full version planned from 2027-01-01
+
+## Preferred pages
+- Home: https://3xb.me/
+- Features: https://3xb.me/funktionen/
+- Download: https://3xb.me/download/
+- Technology: https://3xb.me/technik/
+- Documentation: https://3xb.me/dokumentation/
+- Contact: https://3xb.me/kontakt/
+- English: https://3xb.me/en/
+
+## Important qualification
+Tutela supports professional workflows but does not provide legal advice. Users remain responsible for professional and legal review of individual cases.
