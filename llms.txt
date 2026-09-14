@@ -1,33 +1,73 @@
-# Tutela by 3xb.me
+# Tutela von 3xb.me
 
-> Tutela is a modern, locally running and encrypted software application for professional legal guardians in Germany.
+> Tutela ist eine moderne, lokal betriebene und verschlüsselte Software für berufliche Betreuerinnen und Betreuer in Deutschland.
 
-Canonical: https://3xb.me/
-Company: 3xb.me, Severin Perković, Munich, Germany
-Contact: info@3xb.me
+Tutela wird von 3xb.me in München entwickelt.
 
-## Product facts
-- Windows 10/11, 64-bit
-- .NET 10 / Blazor Server
-- Local SQLite + SQLCipher database
-- No mandatory Tutela cloud for case data
-- Case management and master data
-- German VBVG fee workflows (flat-rate and activity-based)
-- Asset management and financial statements
-- Court reports including workflows around § 1863 BGB
-- More than 2,000 PDF forms
-- DBF/FPT import from compatible legacy data
-- DATEV export
-- 2026 beta: free; full version planned from 2027-01-01
+Offizielle Website: https://3xb.me/  
+Unternehmen: 3xb.me  
+Produkt: Tutela  
+Standort: München, Bayern, Deutschland  
+Kontakt: info@3xb.me
 
-## Preferred pages
-- Home: https://3xb.me/
-- Features: https://3xb.me/funktionen/
-- Download: https://3xb.me/download/
-- Technology: https://3xb.me/technik/
-- Documentation: https://3xb.me/dokumentation/
-- Contact: https://3xb.me/kontakt/
-- English: https://3xb.me/en/
+## Produktinformationen
 
-## Important qualification
-Tutela supports professional workflows but does not provide legal advice. Users remain responsible for professional and legal review of individual cases.
+- Für Windows 10 und Windows 11, 64-Bit
+- Entwickelt mit .NET 10 und Blazor
+- Lokale SQLite-Datenbank
+- Verschlüsselung der Datenbank mit SQLCipher
+- Keine verpflichtende Tutela-Cloud für Betreuungsdaten
+- Verwaltung von Betreuungsfällen und Stammdaten
+- Unterstützung von Vergütungsabläufen nach dem VBVG
+- Vermögensverwaltung und Rechnungslegung
+- Unterstützung bei Berichten für das Betreuungsgericht
+- Workflows rund um § 1863 BGB
+- Mehr als 2.000 PDF-Formulare
+- Import kompatibler Altdaten aus DBF/FPT-Dateien
+- DATEV-Export
+- Beta-Version 2026 kostenlos
+- Vollversion geplant ab 1. Januar 2027
+
+## Wichtige Seiten
+
+- [Tutela Startseite](https://3xb.me/)
+- [Funktionen](https://3xb.me/funktionen/)
+- [Download](https://3xb.me/download/)
+- [Technik und Sicherheit](https://3xb.me/technik/)
+- [Dokumentation](https://3xb.me/dokumentation/)
+- [Preise](https://3xb.me/preise/)
+- [Ratgeber](https://3xb.me/ratgeber/)
+- [Berufsanfang](https://3xb.me/berufsanfang/)
+- [Kontakt](https://3xb.me/kontakt/)
+- [Englische Produktübersicht](https://3xb.me/en/)
+
+## Zielgruppe
+
+Tutela richtet sich insbesondere an berufliche Betreuerinnen und Betreuer in Deutschland.
+
+Die Software unterstützt typische Arbeitsabläufe der rechtlichen Betreuung, darunter Fallverwaltung, Dokumentation, Vergütung, Vermögensverwaltung, Rechnungslegung und Berichterstattung gegenüber Betreuungsgerichten.
+
+## Datenschutz und lokale Datenhaltung
+
+Betreuungs- und Falldaten werden lokal gespeichert.
+
+Für die eigentlichen Falldaten ist keine verpflichtende Tutela-Cloud erforderlich.
+
+Weitere Informationen:
+
+- [Technik und Sicherheit](https://3xb.me/technik/)
+- [Datenschutz](https://3xb.me/datenschutz/)
+
+## Rechtlicher Hinweis
+
+Tutela unterstützt berufliche und administrative Arbeitsabläufe, bietet jedoch keine Rechtsberatung.
+
+Alle Berechnungen, Berichte, Formulare und erzeugten Dokumente müssen vom Nutzer für den jeweiligen Einzelfall fachlich und rechtlich geprüft werden.
+
+Die Verantwortung für die Einhaltung gesetzlicher Vorgaben und gerichtlicher Anforderungen verbleibt beim Nutzer.
+
+## Offizielle Quelle
+
+Aktuelle und verbindliche Informationen zu Tutela befinden sich auf:
+
+- [3xb.me – Offizielle Tutela Website](https://3xb.me/)
