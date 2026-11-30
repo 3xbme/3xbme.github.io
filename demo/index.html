@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://analytics.dzeksn.com; connect-src 'self' https://analytics.dzeksn.com; img-src 'self' data:; style-src 'self'; font-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tutela Demo – Betreuungssoftware ausprobieren | 3xb.me</title>
+  <meta name="description" content="Tutela ohne Anmeldung ausprobieren: Betreuervergütung nach VBVG berechnen, bayerischen Vergütungsantrag und Jahresbericht vorbereiten – mit erfundenen Daten.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://3xb.me/demo/">
+  <meta name="theme-color" content="#111a20">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Tutela · 3xb.me">
+  <meta property="og:title" content="Tutela Demo – Betreuungssoftware ausprobieren">
+  <meta property="og:description" content="Tutela ohne Anmeldung ausprobieren: Betreuervergütung nach VBVG berechnen, bayerischen Vergütungsantrag und Jahresbericht vorbereiten – mit erfundenen Daten.">
+  <meta property="og:url" content="https://3xb.me/demo/">
+  <meta property="og:image" content="https://3xb.me/assets/img/og-tutela.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tutela – Software für rechtliche Betreuung">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tutela Demo – Betreuungssoftware ausprobieren">
+  <meta name="twitter:description" content="Tutela ohne Anmeldung ausprobieren: Betreuervergütung nach VBVG berechnen, bayerischen Vergütungsantrag und Jahresbericht vorbereiten – mit erfundenen Daten.">
+  <meta name="twitter:image" content="https://3xb.me/assets/img/og-tutela.png">
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <link rel="preload" href="../assets/fonts/albertsans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/newsreader-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="demo.css">
+  <script defer src="demo.js"></script>
+  <script defer src="https://analytics.dzeksn.com/script.js" data-website-id="1320b27f-5acb-4fa5-b828-6eb7b4961d78" data-do-not-track="true"></script>
+</head>
+<body>
+  <a class="skip" href="#tt-ansicht">Zur Demo-Anwendung springen</a>
+
+  <header class="demo-hinweis" role="region" aria-label="Hinweis zur Demo">
+    <p><span class="demo-hinweis-marke">Demo</span> <span>Demo mit erfundenen Beispieldaten – nichts wird gespeichert oder gesendet.</span></p>
+    <div class="demo-hinweis-aktionen">
+      <a href="../">← zurück zu 3xb.me</a>
+      <a class="btn btn-primary btn-sm" href="../preise/">Kostenlos testen</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="demo-intro">
+      <p class="tt-eyebrow">Tutela · Software für rechtliche Betreuung</p>
+      <h1>Tutela ausprobieren – ohne Anmeldung</h1>
+      <p>Bedienbar sind Übersicht, Betreute mit Akte, pauschale Abrechnung mit amtlichem Antrag für Bayern, der Jahresbericht ans Gericht und die Vermögensverwaltung. Bereiche mit grünem Punkt im Menü funktionieren in der Demo.</p>
+    </div>
+
+    <div class="demo-rahmen">
+      <div class="tt-app" id="tt-app" role="region" aria-label="Tutela Demo-Anwendung">
+        <aside class="tt-sidebar" id="tt-seitenleiste" aria-label="Menü der Anwendung">
+          <div class="tt-brand">
+            <a href="#/uebersicht" class="tt-wortmarke">Tutela<span class="tt-punkt">.</span></a>
+            <button type="button" class="tt-menue-zu" id="tt-menue-zu" aria-label="Menü schließen">✕</button>
+          </div>
+          <div class="tt-brand-sub">Software für rechtliche Betreuung</div>
+          <p class="tt-nav-legende" id="tt-nav-legende"><span class="tt-live" aria-hidden="true"></span> in der Demo bedienbar; übrige Punkte im kostenlosen Test</p>
+          <nav class="tt-nav" id="tt-nav" aria-label="Hauptnavigation"></nav>
+          <div class="tt-sidebar-fuss">
+            <div class="tt-user-name">Demo-Zugang</div>
+            <div class="tt-user-rolle">Beispieldaten</div>
+          </div>
+        </aside>
+        <button type="button" class="tt-schleier" id="tt-schleier" aria-label="Menü schließen" tabindex="-1"></button>
+        <div class="tt-main">
+          <div class="tt-topbar">
+            <button type="button" class="tt-menue-auf" id="tt-menue-auf" aria-label="Menü öffnen" aria-controls="tt-seitenleiste" aria-expanded="false"><span></span><span></span><span></span></button>
+            <a href="#/uebersicht" class="tt-wortmarke tt-wortmarke-mobil">Tutela<span class="tt-punkt">.</span></a>
+            <span class="tt-plakette">Demo · Beispieldaten</span>
+          </div>
+          <div class="tt-content" id="tt-ansicht" tabindex="-1">
+            <noscript><p class="note">Die Demo benötigt JavaScript. Alles läuft nur in Ihrem Browser – es wird nichts gesendet.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="demo-text" id="demo-text" aria-labelledby="demo-text-titel">
+      <div class="demo-text-inhalt">
+        <h2 id="demo-text-titel">Was die Demo zeigt – und was Tutela zusätzlich erledigt</h2>
+        <p>Die Demo rechnet mit derselben Logik wie Tutela: Betreuungsmonate ab dem Wirksamwerden der Bestellung, Vergütungsstufe, Zeitstufe, Wohnform und Vermögensstatus zum Monatsende sowie anteilige Rumpfmonate. Die Beträge kommen aus derselben Vergütungstabelle, die auch die Anwendung verwendet. Der amtliche bayerische Antrag erscheint hier als Vorschau der Formularzeilen, der Jahresbericht als Entwurf mit laufender Prüfung der Pflichtangaben. Alle Personen, Konten und Buchungen sind erfunden. Ihre Eingaben bleiben im Arbeitsspeicher dieses Browserfensters; nach dem Neuladen beginnt die Demo von vorn.</p>
+        <h3>Im echten Tutela</h3>
+        <p>Tutela läuft als Web-Anwendung auf einem Server. Die Datenbank wird verschlüsselt gespeichert und erst nach der Anmeldung geöffnet; die Anmeldung verlangt eine Zwei-Faktor-Bestätigung per Authenticator-App oder E-Mail-Code. Anträge, Berichte und Abrechnungen entstehen als PDF und werden in der Akte der betreuten Person abgelegt. Dazu kommen die Bereiche, die hier nur im Menü stehen: Termine, Post, Rechnungslegung, Fachmodule und die Übernahme der Daten aus dem bisherigen Programm.</p>
+        <p>Tutela nimmt Ihnen Rechenarbeit und Formalien ab, ersetzt aber keine rechtliche Prüfung im Einzelfall.</p>
+        <div class="toolbar">
+          <a class="btn btn-primary" href="../preise/">Tutela kostenlos testen</a>
+          <a class="btn btn-ghost" href="../">Mehr über Tutela</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="demo-fuss">
+    <span>Tutela · Demo-Modus · alle Daten erfunden</span>
+    <a href="../">← zurück zu 3xb.me</a>
+    <a href="../kontakt/">Kontakt</a>
+    <a href="../impressum/" rel="nofollow">Impressum</a>
+    <a href="../datenschutz/" rel="nofollow">Datenschutz</a>
+    <a href="https://showroom.dzeksn.com/" title="Arijan Rahimic – Webdesign und Webentwicklung aus München">Webdesign München · Arijan Rahimic</a>
+  </footer>
+
+  <div class="tt-toast" id="tt-toast" role="status" aria-live="polite"></div>
+  <p class="sr-only" id="tt-status" role="status" aria-live="polite"></p>
+</body>
+</html>

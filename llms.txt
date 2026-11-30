@@ -1,0 +1,40 @@
+# Tutela · 3xb.me
+
+> Tutela ist eine Betreuungssoftware für Berufsbetreuerinnen und Berufsbetreuer in Deutschland. Sie läuft als Web-App im Browser auf dem eigenen Server des Betreuungsbüros und bündelt Fallakte, pauschale Vergütung nach VBVG, den amtlichen Vergütungsantrag für Bayern ab 2027, Berichte nach § 1863 BGB sowie Vermögensverwaltung mit Rechnungslegung. Anbieter ist 3xb.me (Severin Perković) in München. Die Vollversion lässt sich nach Anmeldung kostenlos testen.
+
+Wichtige Fakten:
+
+- Web-App, keine Installation auf dem Arbeitsplatz-PC; Server mit Linux (empfohlen Ubuntu 24.04/26.04, x86_64)
+- Datenbank mit AES-256 verschlüsselt (SQLCipher); Schlüssel je Person mit Argon2id verpackt, nur im Arbeitsspeicher, solange jemand angemeldet ist
+- Zwei-Faktor-Anmeldung für jede Person Pflicht (KeePass/Authenticator-App oder E-Mail-Code), Rollen Admin und Mitarbeit
+- Pauschale nach §§ 8, 9 VBVG mit den Sätzen ab 01.01.2026; ältere Zeiträume mit den damals geltenden Tabellen
+- Amtlicher Vergütungsantrag Bayern (Anlage 2 BayFGV, Pflicht ab 01.01.2027) als einreichfertiges PDF; Einreichung durch die Nutzer über eBO oder Mein Justizpostfach, kein Direktversand
+- Formularbibliothek mit 2.076 amtlichen Formularen
+- Datenübernahme aus dem bisherigen Programm (DBF/FPT-Tabellen) und aus der Windows-Ausgabe von Tutela
+- Seit November 2026 bei einem Betreuungsbüro in Bayern im Einsatz
+- Keine Rechtsberatung: Berechnungen und Dokumente prüfen die Nutzer selbst
+
+## Produkt
+
+- [Startseite](https://3xb.me/): Überblick über Tutela mit Blick in die Akte
+- [Funktionen](https://3xb.me/funktionen/): alle Menügruppen von Akte bis Administration
+- [Demo](https://3xb.me/demo/): Abrechnung, Antrag, Bericht und Vermögen im Browser ausprobieren, mit erfundenen Beispieldaten
+- [Kostenlos testen & Preise](https://3xb.me/preise/): Test der Vollversion per E-Mail, Telefon oder Newsletter; Preis nach Büro im Gespräch
+
+## Fachthemen
+
+- [Vergütung nach VBVG](https://3xb.me/vbvg-abrechnung/): Betreuungsmonate, Rumpfmonate, Zeitstufen, Vermögensstatus
+- [Vergütungsantrag Bayern 2027](https://3xb.me/verguetungsantrag-bayern/): was sich ändert, Ausnahmen, Formularzeilen, Einreichungsweg
+- [Berichte nach § 1863 BGB](https://3xb.me/betreuungsbericht/): Anfangs-, Jahres- und Schlussbericht mit Pflichtangaben-Prüfung
+- [Vermögen & Rechnungslegung](https://3xb.me/vermoegensverwaltung/): Konten, Kontenabgleich, Rechnungslegung, Vermögensverzeichnis, DATEV-Export
+
+## Betrieb und Sicherheit
+
+- [Sicherheit & Datenschutz](https://3xb.me/technik/): Datentresor, Zwei-Faktor-Anmeldung, Grenzen des Schutzes
+- [Betrieb & Installation](https://3xb.me/dokumentation/): Serveranforderungen, Installationsskript, Updates, Sicherungen
+- [Umstieg & Datenübernahme](https://3xb.me/umstieg/): Import aus dem bisherigen Programm und aus der Windows-Ausgabe
+- [Für den Berufsstart](https://3xb.me/berufsanfang/): das Büro von Anfang an strukturiert aufsetzen
+
+## Optional
+
+- [Kontakt](https://3xb.me/kontakt/): info@3xb.me, Telefon +49 89 38157045, Astrid-Lindgren-Straße 58, 81829 München

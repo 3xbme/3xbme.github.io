@@ -1,0 +1,33 @@
+{
+  "name": "Tutela",
+  "anbieter": {
+    "name": "3xb.me",
+    "inhaber": "Severin Perković",
+    "adresse": "Astrid-Lindgren-Straße 58, 81829 München, Deutschland",
+    "telefon": "+498938157045",
+    "email": "info@3xb.me",
+    "website": "https://3xb.me/"
+  },
+  "kategorie": "Betreuungssoftware für rechtliche Betreuung (Berufsbetreuer, Betreuungsvereine)",
+  "region": "Deutschland; amtlicher Vergütungsantrag speziell für Bayern",
+  "betrieb": "Web-App auf dem eigenen Linux-Server des Büros, Zugriff per Browser",
+  "angebot": "Vollversion kostenlos testen nach Anmeldung per E-Mail, Telefon oder Newsletter; Preis für den Dauerbetrieb im Gespräch",
+  "funktionen": [
+    "Fallakte mit Aufgabenkreisen, Beschlüssen, Dokumenten (Handy-Scan), Terminen, Aufgaben, Checklisten",
+    "Pauschale Vergütung nach §§ 8, 9 VBVG, Sätze ab 01.01.2026, ältere Zeiträume nach damaligen Tabellen",
+    "Amtlicher Vergütungsantrag Bayern (Anlage 2 BayFGV) als PDF, einzeln oder für alle",
+    "Berichte nach § 1863 BGB mit Pflichtangaben-Prüfung",
+    "Vermögensverwaltung, Kontenabgleich, Rechnungslegung, Vermögensverzeichnis, DATEV-Export",
+    "2.076 amtliche Formulare mit Vorbelegung aus der Akte",
+    "Briefe, Serienbriefe, Postbuch, Etiketten, Statistiken"
+  ],
+  "sicherheit": [
+    "AES-256-verschlüsselte Datenbank (SQLCipher), Schlüssel nur im Arbeitsspeicher",
+    "Zwei-Faktor-Anmeldung für jede Person Pflicht",
+    "Automatische Abmeldung bei Inaktivität (Standard 30 Minuten)",
+    "Nächtliche verschlüsselte Sicherung, 14 Tage aufbewahrt"
+  ],
+  "demo": "https://3xb.me/demo/",
+  "test": "https://3xb.me/preise/#testen",
+  "hinweis": "Tutela erbringt keine Rechtsberatung und sendet Anträge nicht selbst an Gerichte."
+}

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://analytics.dzeksn.com; connect-src 'self' https://analytics.dzeksn.com https://newsletter.dzeksn.com; img-src 'self' data:; style-src 'self'; font-src 'self'; form-action 'self' https://newsletter.dzeksn.com mailto:; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Datenschutz und Sicherheit der Betreuungssoftware | Tutela</title>
+<meta name="description" content="Wie Tutela Betreuungsakten schützt: AES-256-verschlüsselte Datenbank, Schlüssel nur im Arbeitsspeicher, Zwei-Faktor-Pflicht, eigener Server des Büros. Jetzt testen.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://3xb.me/technik/">
+<meta name="author" content="3xb.me">
+<meta name="theme-color" content="#ecebe5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f171c" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Datenschutz und Sicherheit der Betreuungssoftware | Tutela">
+<meta property="og:description" content="Wie Tutela Betreuungsakten schützt: AES-256-verschlüsselte Datenbank, Schlüssel nur im Arbeitsspeicher, Zwei-Faktor-Pflicht, eigener Server des Büros. Jetzt testen.">
+<meta property="og:image" content="https://3xb.me/assets/img/og-tutela.png?v=20261130">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tutela – Betreuungssoftware für Berufsbetreuer, Bildschirm der Web-App mit Beispieldaten">
+<meta property="og:url" content="https://3xb.me/technik/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Tutela · 3xb.me">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Datenschutz und Sicherheit der Betreuungssoftware | Tutela">
+<meta name="twitter:description" content="Wie Tutela Betreuungsakten schützt: AES-256-verschlüsselte Datenbank, Schlüssel nur im Arbeitsspeicher, Zwei-Faktor-Pflicht, eigener Server des Büros. Jetzt testen.">
+<meta name="twitter:image" content="https://3xb.me/assets/img/og-tutela.png?v=20261130">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon-16x16.png">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../assets/fonts/newsreader-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/albertsans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/styles.css?v=20261130">
+<script src="../assets/js/thema.js?v=20261130"></script>
+<script defer src="../assets/js/main.js?v=20261130"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://3xb.me/#organisation",
+   "name": "3xb.me",
+   "legalName": "3xb.me – Severin Perković",
+   "url": "https://3xb.me/",
+   "email": "info@3xb.me",
+   "telephone": "+498938157045",
+   "faxNumber": "+498938157041",
+   "vatID": "DE463823182",
+   "logo": "https://3xb.me/assets/img/icon-512.png",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Astrid-Lindgren-Straße 58",
+    "postalCode": "81829",
+    "addressLocality": "München",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Severin Perković"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Deutschland"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "info@3xb.me",
+    "telephone": "+498938157045",
+    "availableLanguage": "de"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://3xb.me/#website",
+   "url": "https://3xb.me/",
+   "name": "Tutela · 3xb.me",
+   "inLanguage": "de-DE",
+   "publisher": {
+    "@id": "https://3xb.me/#organisation"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://3xb.me/technik/#seite",
+   "url": "https://3xb.me/technik/",
+   "name": "Datenschutz und Sicherheit der Betreuungssoftware | Tutela",
+   "description": "Wie Tutela Betreuungsakten schützt: AES-256-verschlüsselte Datenbank, Schlüssel nur im Arbeitsspeicher, Zwei-Faktor-Pflicht, eigener Server des Büros. Jetzt testen.",
+   "inLanguage": "de-DE",
+   "isPartOf": {
+    "@id": "https://3xb.me/#website"
+   },
+   "about": {
+    "@id": "https://3xb.me/#tutela"
+   },
+   "dateModified": "2026-11-30",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://3xb.me/assets/img/anmeldung-zweiter-faktor-1280.webp"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://3xb.me/#tutela",
+   "name": "Tutela",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Betreuungssoftware",
+   "operatingSystem": "Web-App im Browser; Server mit Linux (Ubuntu oder Debian, x86_64)",
+   "inLanguage": "de",
+   "url": "https://3xb.me/",
+   "image": "https://3xb.me/assets/img/og-tutela.png?v=20261130",
+   "screenshot": "https://3xb.me/assets/img/akte-uebersicht-1280.webp",
+   "description": "Betreuungssoftware für Berufsbetreuerinnen und Berufsbetreuer: pauschale Vergütung nach VBVG, amtlicher Vergütungsantrag Bayern ab 2027, Berichte nach § 1863 BGB, Vermögensverwaltung mit Rechnungslegung, Fallakte, Formulare und Post. Läuft als Web-App auf dem Server des Büros, Daten verschlüsselt, Zwei-Faktor-Anmeldung Pflicht.",
+   "featureList": [
+    "Pauschale Vergütung nach §§ 8, 9 VBVG mit den Sätzen ab 01.01.2026 und den früheren Tabellen für ältere Zeiträume",
+    "Amtlicher Vergütungsantrag Bayern (Anlage 2 BayFGV) als einreichfertiges PDF, auch für alle Betreuten auf einmal",
+    "Anfangs-, Jahres- und Schlussbericht nach § 1863 BGB mit Pflichtangaben-Prüfung",
+    "Vermögensverwaltung, Kontenabgleich, Rechnungslegung und Vermögensverzeichnis, DATEV-Export",
+    "Fallakte, Dokumente mit Handy-Scan, Termine, Aufgaben, Checklisten, Betreuungsplan",
+    "Formularbibliothek mit 2.076 amtlichen Formularen und Vorbelegung aus der Akte",
+    "Verschlüsselte Datenbank (AES-256), Zwei-Faktor-Anmeldung für jede Person, Rollen Admin und Mitarbeit"
+   ],
+   "publisher": {
+    "@id": "https://3xb.me/#organisation"
+   },
+   "provider": {
+    "@id": "https://3xb.me/#organisation"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Tutela",
+     "item": "https://3xb.me/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Sicherheit & Datenschutz",
+     "item": "https://3xb.me/technik/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://3xb.me/technik/#fragen",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Wo liegen die Daten?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Auf dem Server, den Ihr Büro betreibt oder betreiben lässt, unter Ihrer eigenen Domain. Es gibt keine zentrale Tutela-Cloud, in der die Akten mehrerer Büros zusammen liegen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wer kann die Akten lesen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nur angemeldete Personen Ihres Büros mit eigenem Zugang. Ist niemand angemeldet, ist der Tresor geschlossen, dann kommt auch Tutela selbst nicht an die Daten. Admins sehen keine Passwörter, weil das Passwort zugleich den Schlüssel verschließt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Was passiert, wenn ich mein Passwort vergesse?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Eine Admin-Person schickt Ihnen einen neuen Zugangslink. Haben alle Admins ihr Passwort verloren, hilft nur der Notfallschlüssel. Ohne ihn sind die Daten in diesem Fall nicht wiederherstellbar."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="https://analytics.dzeksn.com/script.js" data-website-id="1320b27f-5acb-4fa5-b828-6eb7b4961d78" data-do-not-track="true"></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <div class="huelle kopf-innen">
+    <a class="marke" href="../" aria-label="Tutela von 3xb.me – Startseite"><span class="marke-wort">Tutela<span>.</span></span><span class="marke-von">von 3xb.me</span></a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="../funktionen/">Funktionen</a><a href="../verguetungsantrag-bayern/">Bayern 2027</a><a href="../technik/" aria-current="page">Sicherheit</a><a href="../demo/">Demo</a><a href="../preise/">Testen &amp; Preise</a><a href="../kontakt/">Kontakt</a><a class="knopf knopf--voll knopf--klein" href="../preise/#testen">Kostenlos testen</a>
+    </nav>
+    <button class="thema-knopf" id="thema" type="button" aria-label="Darstellung umschalten"><svg class="sonne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="mond" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="inhalt">
+<section class="seitenkopf">
+  <div class="huelle">
+    <nav class="pfad" aria-label="Brotkrumen"><ol><li><a href="../">Tutela</a></li><li aria-current="page">Sicherheit & Datenschutz</li></ol></nav>
+    <p class="kennzeile">Sicherheit &amp; Datenschutz</p>
+    <h1>Betreuungsakten gehören in einen Tresor, nicht in eine fremde Cloud</h1>
+    <p class="lead">In einer Betreuungsakte stehen Diagnosen, Kontostände, Familienverhältnisse und Gerichtsbeschlüsse. Tutela läuft deshalb auf dem Server Ihres Büros unter dessen eigener Domain und speichert alles in einer verschlüsselten Datenbank, deren Schlüssel nirgends abgelegt ist.</p>
+    <div class="knopf-reihe"><a class="knopf knopf--voll" href="../preise/#testen">Kostenlos testen</a><a class="knopf knopf--rahmen" href="../dokumentation/">Betrieb &amp; Installation</a></div>
+  </div>
+</section>
+
+<section class="abschnitt schrank">
+  <div class="huelle">
+    <div class="abschnitt-kopf auf"><p class="kennzeile">Der Datentresor</p><h2>Was „verschlüsselt“ bei Tutela genau heißt</h2></div>
+    <div class="raster raster--2">
+      <div class="karte karte--reiter auf"><span class="etikett">AES-256</span><h3>Verschlüsselte Datenbank</h3><p>Alle Daten des Büros liegen in einer mit AES-256 verschlüsselten Datenbank (SQLCipher). Dokumente, Scans, Anträge und Berichte werden ebenfalls verschlüsselt in der Akte abgelegt.</p></div>
+      <div class="karte karte--reiter auf"><span class="etikett">Schlüssel</span><h3>Der Schlüssel wird nie gespeichert</h3><p>Für jede Person liegt er mit ihrem Passwort verschlossen vor, abgeleitet mit Argon2id. Erst eine Anmeldung öffnet den Tresor. Deshalb kann auch kein Admin Ihr Passwort einsehen.</p></div>
+      <div class="karte karte--reiter auf"><span class="etikett">Sperre</span><h3>Der Tresor schließt sich selbst</h3><p>Nach der letzten Abmeldung oder nach einer einstellbaren Zeit ohne Eingabe, standardmäßig 30 Minuten, wird der Schlüssel aus dem Arbeitsspeicher entfernt. Jede Sitzung endet außerdem nach einer Höchstdauer.</p></div>
+      <div class="karte karte--reiter auf"><span class="etikett">Kopien</span><h3>Kopien sind ohne Passwort wertlos</h3><p>Festplatte, Sicherungen und Server-Kopien lassen sich ohne Passwort nicht lesen. Beim Import werden Altdaten nur im Arbeitsspeicher entpackt und danach gelöscht.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt abschnitt--eng">
+  <div class="huelle">
+    <div class="paar">
+      <div class="prosa auf">
+        <h2>Anmeldung mit zweitem Faktor, für jede Person</h2>
+        <p>Jede Anmeldung besteht aus Passwort und zweitem Faktor. Der zweite Faktor ist Pflicht: ein sechsstelliger Code aus KeePass, KeePassXC oder einer Authenticator-App, alternativ ein Code per E-Mail, der zehn Minuten gilt.</p>
+        <p>Passwörter haben mindestens zwölf Zeichen, zu einfache oder bekannte Passwörter lehnt Tutela ab. Nach fünf falschen Versuchen wird das Konto vorübergehend gesperrt, bei weiteren Fehlversuchen länger.</p>
+        <p>Neue Personen bekommen einen Einmal-Link, der 72 Stunden gilt. Es gibt zwei Rollen: Admin verwaltet Zugänge, Sicherungen und Einstellungen, Mitarbeit arbeitet mit allen Akten ohne Zugriff auf die Verwaltung.</p>
+      </div>
+      <figure class="bildblatt auf">
+        <img src="../assets/img/anmeldung-zweiter-faktor-1280.webp" srcset="../assets/img/anmeldung-zweiter-faktor-480.webp 480w, ../assets/img/anmeldung-zweiter-faktor-720.webp 720w, ../assets/img/anmeldung-zweiter-faktor-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 600px" width="1280" height="800" alt="Anmeldeseite von Tutela mit Feld für den Bestätigungscode des zweiten Faktors" loading="lazy" decoding="async">
+        <figcaption>Der zweite Schritt jeder Anmeldung.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt abschnitt--eng">
+  <div class="huelle zwei-spalten">
+    <div class="prosa">
+      <h2>Sitzungen, Protokoll, Notfallschlüssel</h2>
+      <p>Admins sehen, wer gerade angemeldet ist, seit wann und von welchem Browser, und können jede Sitzung sofort beenden. Ein Sicherheitsprotokoll listet Anmeldungen, Fehlversuche und Kontenänderungen, ohne Falldaten. Jede Person kann unter „Mein Konto“ ihre anderen Sitzungen beenden, etwa wenn die Abmeldung im Büro vergessen wurde.</p>
+      <p>Der Notfallschlüssel wird bei der Einrichtung einmal angezeigt. Er ist die letzte Rettung, wenn alle Admin-Passwörter verloren sind. Gehört er in falsche Hände, erneuern Sie ihn, der alte wird damit ungültig.</p>
+
+      <h2>Der eigene Server und sein Schutz</h2>
+      <p>Tutela läuft auf einem Linux-Server des Büros, nicht in einer gemeinsamen Cloud mit anderen Kunden. Die Verbindung ist per HTTPS verschlüsselt, das Zertifikat erneuert sich automatisch. Das Installationsskript richtet außerdem ein:</p>
+      <ul class="haken">
+        <li>eine automatische Sperre für Adressen, die auffällig nach Schwachstellen suchen,</li>
+        <li>automatische Sicherheitsupdates des Betriebssystems,</li>
+        <li>einen täglichen Sicherheitscheck, der per E-Mail meldet, wenn eine Komponente eine bekannte Lücke hat,</li>
+        <li>eine nächtliche verschlüsselte Sicherung, 14 Tage aufbewahrt.</li>
+      </ul>
+
+      <h2>Die Grenze, offen gesagt</h2>
+      <p>Wer während einer laufenden Sitzung die Kontrolle über den Server selbst übernimmt, könnte Daten sehen, denn solange gearbeitet wird, ist der Tresor offen. Deshalb gilt: Zugänge sparsam vergeben, nach der Arbeit abmelden und den Server aktuell halten. Ein zweiter Faktor schützt den Zugang, ist aber kein Teil der Verschlüsselung.</p>
+    </div>
+    <aside class="seitenleiste">
+      <div class="karte"><h3>Kurz und technisch</h3>
+        <div class="tabelle-huelle">
+          <table class="tabelle--stapel">
+            <tbody>
+              <tr><td data-titel="Datenbank">SQLCipher, AES-256</td></tr>
+              <tr><td data-titel="Schlüssel">je Person mit Argon2id verpackt, nur im RAM</td></tr>
+              <tr><td data-titel="Anmeldung">Passwort ≥ 12 Zeichen + TOTP oder E-Mail-Code</td></tr>
+              <tr><td data-titel="Transport">HTTPS mit automatischer Zertifikatserneuerung</td></tr>
+              <tr><td data-titel="Cookies">Secure, HttpOnly, SameSite=Strict</td></tr>
+              <tr><td data-titel="Basis">.NET 10, Blazor Server</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="karte"><h3>Sichern und umziehen</h3><p>Sicherungen, Umzugsdateien mit eigenem Passwort und die Datenübernahme beschreibt die Seite zum Betrieb.</p><a class="mehr" href="../dokumentation/">Zum Betrieb →</a></div>
+    </aside>
+  </div>
+</section>
+
+<section class="abschnitt abschnitt--eng">
+  <div class="huelle">
+    <div class="abschnitt-kopf"><h2>Fragen zur Sicherheit</h2></div>
+    <div class="faq">
+      <details><summary>Wo liegen die Daten?</summary><div class="antwort"><p>Auf dem Server, den Ihr Büro betreibt oder betreiben lässt, unter Ihrer eigenen Domain. Es gibt keine zentrale Tutela-Cloud, in der die Akten mehrerer Büros zusammen liegen.</p></div></details>
+      <details><summary>Wer kann die Akten lesen?</summary><div class="antwort"><p>Nur angemeldete Personen Ihres Büros mit eigenem Zugang. Ist niemand angemeldet, ist der Tresor geschlossen, dann kommt auch Tutela selbst nicht an die Daten. Admins sehen keine Passwörter, weil das Passwort zugleich den Schlüssel verschließt.</p></div></details>
+      <details><summary>Was passiert, wenn ich mein Passwort vergesse?</summary><div class="antwort"><p>Eine Admin-Person schickt Ihnen einen neuen Zugangslink. Haben alle Admins ihr Passwort verloren, hilft nur der Notfallschlüssel. Ohne ihn sind die Daten in diesem Fall nicht wiederherstellbar.</p></div></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="fuss">
+  <div class="huelle">
+    <div class="fuss-raster">
+      <div class="fuss-marke">
+        <p class="marke-wort">Tutela<span>.</span></p>
+        <p>Betreuungssoftware für Berufsbetreuerinnen und Berufsbetreuer. Läuft im Browser, die Daten liegen verschlüsselt auf dem Server Ihres Büros.</p>
+        <p>3xb.me · Astrid-Lindgren-Straße 58 · 81829 München</p>
+      </div>
+      <div><h2>Produkt</h2><ul><li><a href="../funktionen/">Alle Funktionen</a></li><li><a href="../demo/">Demo ausprobieren</a></li><li><a href="../preise/">Kostenlos testen &amp; Preise</a></li><li><a href="../technik/">Sicherheit &amp; Datenschutz</a></li><li><a href="../dokumentation/">Betrieb &amp; Installation</a></li></ul></div><div><h2>Themen</h2><ul><li><a href="../vbvg-abrechnung/">Vergütung nach VBVG</a></li><li><a href="../verguetungsantrag-bayern/">Vergütungsantrag Bayern 2027</a></li><li><a href="../betreuungsbericht/">Berichte nach § 1863 BGB</a></li><li><a href="../vermoegensverwaltung/">Vermögen &amp; Rechnungslegung</a></li><li><a href="../umstieg/">Umstieg &amp; Datenübernahme</a></li><li><a href="../berufsanfang/">Für den Berufsstart</a></li></ul></div><div><h2>Kontakt</h2><ul><li><a href="../kontakt/">Kontakt &amp; Vorführung</a></li><li><a href="../impressum/" rel="nofollow">Impressum</a></li><li><a href="../datenschutz/" rel="nofollow">Datenschutz</a></li><li><a href="mailto:info@3xb.me">info@3xb.me</a></li><li><a href="tel:+498938157045">089 38157045</a></li></ul></div>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 3xb.me · Tutela. Alle Namen und Daten in den Abbildungen sind erfunden.</span>
+      <span>Website: <a href="https://showroom.dzeksn.com/" title="Arijan Rahimic – Webdesign und Webentwicklung aus München">Webdesign München · Arijan Rahimic</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+/* TEAM */
+Anbieter: 3xb.me, Severin Perković, München
+Website: Arijan Rahimic, https://showroom.dzeksn.com/
+
+/* SITE */
+Sprache: Deutsch
+Technik: HTML, CSS, JavaScript ohne Frameworks; Schriften lokal (Newsreader, Albert Sans, Sometype Mono)
