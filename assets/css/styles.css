@@ -358,3 +358,53 @@ button[disabled] { opacity: .6; cursor: progress; }
 @media print { .kopf, .fuss, .thema-knopf, .weiter-hinweis { display: none; } body { background: #fff; } }
 .schrank a.knopf--rahmen { background: transparent; color: var(--schrank-text); border-color: var(--schrank-text); box-shadow: 4px 4px 0 rgba(228,234,232,.25); }
 .schrank a.knopf--rahmen:hover { box-shadow: 6px 6px 0 rgba(228,234,232,.35); }
+
+/* ---------- Werkzeug: PDF verkleinern (Ablage mit Registerreiter) ---------- */
+.pv-abschnitt { padding-top: 12px; }
+.pv { position: relative; margin-top: 31px; background: var(--flaeche); border: 1px solid var(--linie-stark); border-radius: var(--r); border-top-left-radius: 0; padding: clamp(18px, 3vw, 32px); box-shadow: var(--kante); min-width: 0; }
+.pv-reiter { position: absolute; left: -1px; top: -31px; height: 31px; display: inline-flex; align-items: center; padding: 0 14px; background: var(--flaeche); border: 1px solid var(--linie-stark); border-bottom: 0; border-radius: 10px 10px 0 0; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--siegel-text); }
+.pv-zone { position: relative; display: grid; justify-items: center; text-align: center; gap: 6px; padding: clamp(28px, 5vw, 48px) 18px; border: 2px dashed var(--linie-stark); border-radius: var(--r); background: var(--flaeche-2); transition: border-color .2s, background-color .2s, transform .25s var(--ease); }
+.pv-zone:hover, .pv-zone--ueber { border-color: var(--amt-text); background: var(--amt-hauch); }
+.pv-zone--ueber { transform: scale(1.01); }
+.pv-zone:focus-within { outline: 3px solid var(--amt-text); outline-offset: 3px; }
+.pv-eingabe { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.pv-symbol { width: 48px; height: 48px; color: var(--amt-text); }
+.pv-zone-titel { margin: 4px 0 0; font-family: var(--serif); font-weight: 600; font-size: clamp(1.3rem, 2.4vw, 1.6rem); line-height: 1.25; }
+.pv-zone-titel label { color: var(--amt-text); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; cursor: pointer; }
+.pv-oder { color: var(--tinte-2); font-weight: 500; }
+.pv-zone-text { margin: 0; max-width: 52ch; font-size: 15px; color: var(--dunst); }
+.pv-stufen { border: 0; padding: 0; margin: 24px 0 0; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pv-stufen legend { padding: 0; margin-bottom: 10px; font-family: var(--mono); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--tinte-2); }
+.pv-stufe { position: relative; display: grid; gap: 2px; padding: 14px 16px 14px 46px; border: 1px solid var(--linie-stark); border-radius: 10px; background: var(--flaeche); cursor: pointer; transition: border-color .2s, background-color .2s; min-width: 0; }
+.pv-stufe:hover { border-color: var(--tinte-2); }
+.pv-stufe input { position: absolute; left: 16px; top: 17px; width: 18px; height: 18px; margin: 0; accent-color: var(--amt); }
+.pv-stufe:has(input:checked) { border-color: var(--amt); background: var(--amt-hauch); box-shadow: inset 0 0 0 1px var(--amt); }
+.pv-stufe:has(input:focus-visible) { outline: 3px solid var(--amt-text); outline-offset: 2px; }
+.pv-stufe-name { font-weight: 650; }
+.pv-stufe-text { font-size: 14.5px; line-height: 1.45; color: var(--tinte-2); }
+.pv-liste { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; }
+.pv-liste:empty { display: none; }
+.pv-eintrag { margin: 0; padding: 14px 16px; border: 1px solid var(--linie-stark); border-radius: 10px; background: var(--flaeche); display: grid; gap: 8px; min-width: 0; }
+.pv-kopf { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; justify-content: space-between; min-width: 0; }
+.pv-name { font-weight: 650; overflow-wrap: anywhere; min-width: 0; }
+.pv-groesse { font-family: var(--mono); font-size: 13px; color: var(--dunst); white-space: nowrap; }
+.pv-stand { display: grid; gap: 6px; }
+.pv-balken { height: 6px; border-radius: 3px; background: var(--flaeche-2); border: 1px solid var(--linie); overflow: hidden; }
+.pv-balken span { display: block; height: 100%; background: var(--linie-stark); transform: scaleX(.02); transform-origin: left; transition: transform .3s var(--ease); }
+.pv-eintrag--arbeit .pv-balken span { background: var(--amt); }
+.pv-eintrag--gut .pv-balken span { background: var(--amt); }
+.pv-eintrag--fehler .pv-balken span, .pv-eintrag--gleich .pv-balken span { background: var(--linie-stark); }
+.pv-eintrag--fehler { border-color: var(--siegel); }
+.pv-text { margin: 0; font-size: 15px; color: var(--tinte-2); }
+.pv-eintrag--gut .pv-text { font-family: var(--mono); font-size: 14px; color: var(--tinte); }
+.pv-aktionen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.pv-aktionen:empty { display: none; }
+.pv-notiz { flex-basis: 100%; order: -1; margin: 0; padding-left: 12px; border-left: 3px solid var(--siegel); font-size: 14.5px; color: var(--tinte-2); }
+.pv-weg { min-height: 42px; padding: 6px 0; border: 0; background: none; font: inherit; font-size: 15px; color: var(--tinte-2); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.pv-weg:hover { color: var(--siegel-text); }
+.pv-weg[hidden] { display: none; }
+.pv-fuss { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; align-items: center; margin-top: 18px; }
+.pv-schutz { display: flex; gap: 10px; align-items: flex-start; margin: 0; font-size: 14.5px; color: var(--tinte-2); min-width: 0; }
+.pv-schutz svg { flex: none; width: 20px; height: 20px; margin-top: 1px; color: var(--amt-text); }
+@media (max-width: 860px) { .pv-stufen { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { .pv { padding: 14px; box-shadow: 3px 3px 0 var(--tinte); } .pv-zone { padding: 24px 12px; } .pv-oder { display: block; } }

@@ -28,6 +28,14 @@
     "Nächtliche verschlüsselte Sicherung, 14 Tage aufbewahrt"
   ],
   "demo": "https://3xb.me/demo/",
+  "werkzeuge": [
+    {
+      "name": "PDF verkleinern",
+      "url": "https://3xb.me/pdf-verkleinern/",
+      "kosten": "kostenlos",
+      "beschreibung": "Verkleinert PDF-Dateien im eigenen Browser, ohne Upload. Bilder und Scans werden neu komprimiert (Seitenscans auf 300, 200 oder 150 dpi); Text, Schriften und Formularfelder bleiben unverändert."
+    }
+  ],
   "test": "https://3xb.me/preise/#testen",
   "hinweis": "Tutela erbringt keine Rechtsberatung und sendet Anträge nicht selbst an Gerichte."
 }

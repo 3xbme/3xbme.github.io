@@ -1,0 +1,54 @@
+3xb.me · Fremdbibliothek im Ordner assets/vendor/
+=================================================
+
+Wird nur vom Werkzeug „PDF verkleinern“ (/pdf-verkleinern/) geladen, lokal,
+ohne CDN. Die Verarbeitung läuft vollständig im Browser.
+
+pdf-lib.min.js
+  pdf-lib 1.17.1 (UMD-Build) · https://github.com/Hopding/pdf-lib
+  Copyright (c) 2019 Andrew Dillon · MIT-Lizenz
+  (byte-gleich mit dist/pdf-lib.min.js aus pdf-lib 1.17.1, ohne sourceMappingURL-Zeile)
+  enthält:
+  - pako 1.0.11 · https://github.com/nodeca/pako
+    Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn · MIT-Lizenz
+    (Teile nach zlib, (C) 1995-2013 Jean-loup Gailly and Mark Adler · zlib-Lizenz)
+  - tslib · Copyright (c) Microsoft Corporation · Apache License 2.0
+    (Hinweis im Dateikopf erhalten)
+
+MIT-Lizenz (Wortlaut, gilt für pdf-lib und pako)
+-----------------------------------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+zlib-Lizenz (Teile von pako)
+----------------------------
+This software is provided 'as-is', without any express or implied warranty.
+In no event will the authors be held liable for any damages arising from the
+use of this software. Permission is granted to anyone to use this software for
+any purpose, including commercial applications, and to alter it and
+redistribute it freely, subject to the following restrictions:
+1. The origin of this software must not be misrepresented; you must not claim
+   that you wrote the original software. If you use this software in a product,
+   an acknowledgment in the product documentation would be appreciated but is
+   not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
+Apache License 2.0 (tslib): http://www.apache.org/licenses/LICENSE-2.0
+sha256 278627f3a5e3efa95e77ab565f10831d3cdb9cbb617ef8388d6ff4bf962d4887  pdf-lib.min.js

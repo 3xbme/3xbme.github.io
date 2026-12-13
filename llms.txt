@@ -35,6 +35,10 @@ Wichtige Fakten:
 - [Umstieg & Datenübernahme](https://3xb.me/umstieg/): Import aus dem bisherigen Programm und aus der Windows-Ausgabe
 - [Für den Berufsstart](https://3xb.me/berufsanfang/): das Büro von Anfang an strukturiert aufsetzen
 
+## Werkzeuge
+
+- [PDF verkleinern](https://3xb.me/pdf-verkleinern/): kostenloses Werkzeug, verkleinert PDFs direkt im Browser ohne Upload; Bilder und Scans werden neu komprimiert, Text bleibt unverändert
+
 ## Optional
 
 - [Kontakt](https://3xb.me/kontakt/): info@3xb.me, Telefon +49 89 38157045, Astrid-Lindgren-Straße 58, 81829 München
